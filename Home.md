@@ -2,7 +2,12 @@
 ## Frontend
 
 ## Backend
+###Employee Endpoints
+
+|Action     |Type    |Path                    |Description         |
+|--------------------|------------------------|--------------------|
+|Create     |POST    |/api/employee           |Creates new employee|
 
 ## Database
-### Conceptual data model
-### Physical data model
+### Conceptual Data Model
+### Physical Data Model
